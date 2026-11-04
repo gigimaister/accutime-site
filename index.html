@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>AccuTime — מערכת נוכחות חכמה לעסקים</title>
+    <meta name="description" content="AccuTime היא מערכת פשוטה לניהול נוכחות ושעות עבודה, עם דיווח כניסה ויציאה, ניהול אתרים, בקשות לתיקון שעות ודוחות נוכחות.">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <a class="skip-link" href="#content">דילוג לתוכן</a>
+    <header class="site-header">
+        <div class="site-header__inner">
+            <a class="brand" href="index.html">
+                <img src="accutime-logo.png" width="640" height="526" alt="AccuTime">
+            </a>
+            <nav class="nav" aria-label="ניווט ראשי">
+                <a href="index.html" aria-current="page">דף הבית</a>
+                <a href="privacy.html">מדיניות פרטיות</a>
+                <a href="accessibility.html">הצהרת נגישות</a>
+            </nav>
+        </div>
+    </header>
+    <main id="content" class="page">
+        <section class="hero">
+            <h1><span class="ltr">AccuTime</span></h1>
+            <p class="tagline">מערכת נוכחות חכמה לעסקים</p>
+            <p class="lead">מערכת פשוטה לניהול נוכחות ושעות עבודה, עם דיווח כניסה ויציאה, ניהול אתרים, בקשות לתיקון שעות ודוחות נוכחות.</p>
+            <p class="pilot">AccuTime נמצאת כעת בשלבי פיילוט.</p>
+        </section>
+
+        <section class="section" aria-labelledby="capabilities">
+            <h2 id="capabilities">מה המערכת עושה</h2>
+            <ul class="grid">
+                <li class="card">
+                    <h3>נוכחות עובדים</h3>
+                    <p>רישום נוכחות לעובדי העסק.</p>
+                </li>
+                <li class="card">
+                    <h3>כניסה ויציאה</h3>
+                    <p>דיווח כניסה ויציאה.</p>
+                </li>
+                <li class="card">
+                    <h3>אתרי עבודה</h3>
+                    <p>ניהול אתר עבודה אחד או יותר.</p>
+                </li>
+                <li class="card">
+                    <h3>בקשות לתיקון שעות</h3>
+                    <p>העובד שולח בקשה לתיקון שעות, והמעסיק מאשר או דוחה אותה.</p>
+                </li>
+                <li class="card">
+                    <h3>לוח נוכחות למעסיק</h3>
+                    <p>סקירת נוכחות העסק במסך הנוכחות של המעסיק.</p>
+                </li>
+                <li class="card">
+                    <h3>דוחות נוכחות</h3>
+                    <p>הפקת דוחות נוכחות לפי ההרשאות במערכת.</p>
+                </li>
+                <li class="card">
+                    <h3>אימות ב-<span class="ltr">WhatsApp</span></h3>
+                    <p>קוד אימות לכניסת עובד ולהפעלת החשבון נמסר בהודעת <span class="ltr">WhatsApp</span>.</p>
+                </li>
+            </ul>
+            <p class="scope">AccuTime היא מערכת לניהול נוכחות. היא אינה מערכת שכר.</p>
+        </section>
+
+        <section class="section" aria-labelledby="location">
+            <h2 id="location">מיקום</h2>
+            <div class="note">
+                <p>מיקום נאסף בעת פעולת דיווח נוכחות בלבד, בהתאם להגדרות המערכת.</p>
+                <p>אין איסוף מיקום רציף לאורך יום העבודה.</p>
+            </div>
+        </section>
+
+        <section class="section" aria-labelledby="audience">
+            <h2 id="audience">למי המערכת מתאימה?</h2>
+            <p>לעסקים עם עובדים ואתר עבודה אחד או יותר.</p>
+        </section>
+
+        <section class="section" aria-labelledby="contact">
+            <h2 id="contact">יצירת קשר</h2>
+            <p>ליצירת קשר בנושא AccuTime ניתן לפנות לצוות המערכת.</p>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="site-footer__inner">
+            <p class="footer-brand"><span class="ltr">AccuTime</span></p>
+            <nav class="nav" aria-label="ניווט תחתון">
+                <a href="index.html" aria-current="page">דף הבית</a>
+                <a href="privacy.html">מדיניות פרטיות</a>
+                <a href="accessibility.html">הצהרת נגישות</a>
+            </nav>
+            <p class="footer-copy">© <span id="year">2026</span> <span class="ltr">AccuTime</span></p>
+        </div>
+    </footer>
+    <script>
+        (function () {
+            var year = document.getElementById("year");
+            if (year) {
+                year.textContent = String(new Date().getFullYear());
+            }
+        })();
+    </script>
+</body>
+</html>
